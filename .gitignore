@@ -1,0 +1,42 @@
+# ========================
+# 📦 NODE MODULES
+# ========================
+node_modules/
+
+# ========================
+# ⚙️ BUILD OUTPUT
+# ========================
+build/
+dist/
+.next/
+out/
+coverage/
+logs/
+*.log
+
+# ========================
+# 🌿 ENVIRONMENT FILES
+# ========================
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# ========================
+# 🧩 OS & EDITOR FILES
+# ========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========================
+# 🧠 CACHE / TEMP FILES
+# ========================
+.npm/
+.cache/
+.tmp/
+temp/
